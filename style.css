@@ -440,19 +440,36 @@ footer a { color: inherit; }
   .topbar nav { flex: 1; }
 }
 
+@media (max-width: 760px) {
+  /* Narrow windows and phones: topics and materials go under the lecture title. */
+  table.schedule,
+  .schedule tbody { display: block; min-width: 0; }
+  .schedule thead { display: none; }
+  .schedule tbody { border-top: 2px solid var(--text); }
+  .schedule tr {
+    display: grid;
+    grid-template-columns: 1.5rem 6.5rem 1fr;
+    padding: 13px 0;
+    border-bottom: 1px solid var(--rule);
+  }
+  .schedule td { padding: 0; border-bottom: none; }
+  .schedule .col-num,
+  .schedule .col-date,
+  .schedule .col-mat { width: auto; }
+  .schedule .col-topics,
+  .schedule .col-mat { grid-column: 3; margin-top: 4px; }
+  .schedule .col-topics:empty,
+  .schedule .col-mat:empty { display: none; }
+  .schedule .col-topics { color: var(--muted); }
+  .schedule .col-topics::before { content: "Potential topics: "; }
+}
+
 @media (max-width: 560px) {
   body { font-size: 16px; }
   .wrap { padding: 0 16px; }
   .masthead { padding-top: 40px; }
   .topbar nav { gap: 14px; }
   .topbar nav a { font-size: 0.85rem; }
-
-  table.schedule { min-width: 0; }
-  .schedule th,
-  .schedule td { padding-left: 8px; padding-right: 8px; }
-  .schedule .col-num { width: 2rem; padding-left: 0; }
-  .schedule .col-date,
-  .schedule .col-mat { width: auto; }
 }
 
 @media (prefers-reduced-motion: reduce) {
