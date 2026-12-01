@@ -364,8 +364,6 @@ table.schedule {
   font-variant-numeric: tabular-nums;
 }
 
-.schedule .col-mat { width: 9rem; }
-
 .schedule tbody tr:hover { background: var(--surface); }
 
 .schedule tr.no-class,
@@ -441,7 +439,7 @@ footer a { color: inherit; }
 }
 
 @media (max-width: 760px) {
-  /* Narrow windows and phones: topics and materials go under the lecture title. */
+  /* Narrow windows and phones: topics go under the lecture title. */
   table.schedule,
   .schedule tbody { display: block; min-width: 0; }
   .schedule thead { display: none; }
@@ -454,12 +452,9 @@ footer a { color: inherit; }
   }
   .schedule td { padding: 0; border-bottom: none; }
   .schedule .col-num,
-  .schedule .col-date,
-  .schedule .col-mat { width: auto; }
-  .schedule .col-topics,
-  .schedule .col-mat { grid-column: 3; margin-top: 4px; }
-  .schedule .col-topics:empty,
-  .schedule .col-mat:empty { display: none; }
+  .schedule .col-date { width: auto; }
+  .schedule .col-topics { grid-column: 3; margin-top: 4px; }
+  .schedule .col-topics:empty { display: none; }
   .schedule .col-topics { color: var(--muted); }
   .schedule .col-topics::before { content: "Potential topics: "; }
 }
