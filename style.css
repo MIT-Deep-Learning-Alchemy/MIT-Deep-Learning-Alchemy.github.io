@@ -109,7 +109,24 @@ h1 {
   color: var(--accent);
 }
 
-.registration { margin: 24px 0 0; }
+.registration {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 12px;
+  margin: 24px 0 0;
+}
+
+.registration-availability {
+  color: var(--accent);
+  font-size: 1rem;
+  font-weight: 600;
+}
+
+.registration-note {
+  margin: 12px 0 0;
+  font-size: 1rem;
+}
 
 .registration-button {
   display: inline-flex;
